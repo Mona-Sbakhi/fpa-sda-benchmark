@@ -80,7 +80,7 @@ fingerprints of all stored models are in `docs/external_test/`. Fine-tuning on t
 `KEEP_WEIGHTS=1 scripts/finetune_cnn.py` (resumable); the three fine-tuned ResNet-50 weights (about 94 MB each) are
 stored in `pedicxr_kit/models/` (each under 100 MB). `pedicxr_kit/` is a self-contained kit that runs the
 confirmatory VinDr-PCXR test on a local computer (see `pedicxr_kit/README.md`). External features: `scripts/ext_paed_features.py`;
-analysis: `scripts/ext_analysis.py`; table: `scripts/ext_table.py`. The earlier RSNA runs `rsna_head`, `cross_K2R`
+analysis: `scripts/ext_analysis.py`; table: `scripts/ext_table.py`. DICOM header properties (photometric interpretation, VOI LUT/windowing, rescale) and VinDr-PCXR exclusions by finding are counted, from headers and labels only, by `scripts/count_dicom_headers_and_exclusions.py`; it writes counts only and can be run where the VinDr-PCXR data are held. The earlier RSNA runs `rsna_head`, `cross_K2R`
 and `cross_R2K` used an image-level split and are kept for the record; the paper reports the corrected runs.
 
 Protocol, cross-dataset and budget studies: `scripts/split_summary.py`, `scripts/cross_summary.py`, and
