@@ -1,0 +1,30 @@
+{
+ "dataset": "RSNA (Normal and Lung Opacity)",
+ "adults_18_100": {
+  "images": 14013,
+  "MONOCHROME1": 0,
+  "VOILUTSequence": 0,
+  "WindowCenter_or_Width": 0,
+  "ModalityLUTSequence": 0,
+  "Rescale_not_identity": 0,
+  "VOI_LUT_or_window_any": 0
+ },
+ "children_1_17": {
+  "images": 847,
+  "MONOCHROME1": 0,
+  "VOILUTSequence": 0,
+  "WindowCenter_or_Width": 0,
+  "ModalityLUTSequence": 0,
+  "Rescale_not_identity": 0,
+  "VOI_LUT_or_window_any": 0
+ },
+ "other_ages": {
+  "images": 3,
+  "MONOCHROME1": 0,
+  "VOILUTSequence": 0,
+  "WindowCenter_or_Width": 0,
+  "ModalityLUTSequence": 0,
+  "Rescale_not_identity": 0,
+  "VOI_LUT_or_window_any": 0
+ }
+}
