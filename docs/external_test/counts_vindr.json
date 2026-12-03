@@ -1,0 +1,41 @@
+{
+ "dataset": "VinDr-PCXR",
+ "label_files": [
+  "image_labels_train.csv",
+  "image_labels_test.csv"
+ ],
+ "labelled_images": 9125,
+ "positive_pneumonia": 1090,
+ "negative_no_finding_only": 6050,
+ "excluded_other_findings": 1985,
+ "excluded_by_finding_images_counted_under_each_finding": {
+  "Bronchitis": 961,
+  "Bronchiolitis": 534,
+  "Other disease": 436,
+  "Hyaline membrane disease": 15,
+  "Situs inversus": 12,
+  "Mediastinal tumor": 7,
+  "CPAM": 6,
+  "Tuberculosis": 5,
+  "Lung tumor": 4,
+  "Diagphramatic hernia": 2,
+  "Congenital emphysema": 2
+ },
+ "excluded_without_any_positive_label": 64,
+ "selected_without_dicom": 0,
+ "selected_with_dicom": 7140,
+ "selected_with_dicom_by_class": {
+  "negative": 6050,
+  "positive": 1090
+ },
+ "matches_confirmatory_test": true,
+ "header_counts_selected": {
+  "images": 7140,
+  "MONOCHROME1": 6956,
+  "VOILUTSequence": 0,
+  "WindowCenter_or_Width": 7140,
+  "ModalityLUTSequence": 0,
+  "Rescale_not_identity": 0,
+  "VOI_LUT_or_window_any": 7140
+ }
+}
