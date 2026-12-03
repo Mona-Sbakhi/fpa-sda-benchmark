@@ -1,0 +1,12 @@
+{
+  "title": "Hybrid FPA-SDA benchmark: code, configurations and per-run results",
+  "upload_type": "software",
+  "version": "1.4.0",
+  "license": "cc-by-4.0",
+  "creators": [
+    {"name": "Alsbakhi, Mona"},
+    {"name": "Alsaqqa, Ahmed"},
+    {"name": "Lubbad, Mohammed"}
+  ],
+  "description": "Code, configurations, per-run outputs (including test-set probabilities), the pre-registration of the external tests with its amendments, the stored models of the external tests, the confirmatory VinDr-PCXR test script with its aggregate results, and the scripts that generate the tables and figures of the hybrid FPA-SDA benchmark for pneumonia detection on chest radiographs."
+}
